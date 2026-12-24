@@ -42,6 +42,7 @@ Institutions can use Qontra through **client licensing** (direct access to syste
 - Website: [qontra.uk](https://qontra.uk)
 - Research: [atlas.qontra.uk](https://atlas.qontra.uk)
 - YouTube: [@Qontra-global](https://www.youtube.com/@Qontra-global)
+- Articles: [Qontra on Medium](https://medium.com/@contact_30079)
 - Founder: [Emmanuel Boniface](https://github.com/emmanuelboniface)
 
 ## Contact

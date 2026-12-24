@@ -46,4 +46,4 @@ Institutions can use Qontra through **client licensing** (direct access to syste
 
 ## Contact
 
-General: contact@qontra.uk · Support: support@qontra.uk
+General: contact@qontra.uk · Support: support@qontra.uk 
